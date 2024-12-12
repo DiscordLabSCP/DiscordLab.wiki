@@ -10,9 +10,13 @@ With this in mind, you need to get your token for a Discord bot. If you don't al
 
 After you have the token, put this inside of the `token` config value in the DiscordLab config.
 
+## Guild ID
+
 From here you will need to invite the bot to your server(s). Head over to the `OAuth2` page and scroll down until `OAuth2 URL Generator` and select `bot` and `applications.commands` and scroll down further to give your bot any permissions you want, I recommend `Administrator` but it doesn't need that to work. After that, continue scrolling until you get to the bottom and make sure `Integration type` is `Guild Install`. Now copy that generated URL and paste it into your browser, then add the bot to the servers you want.
 
 Now to get the guild IDs, first you should figure out what your main server is (if you have 2 or more). Once you have found your server, see if you already have developer mode on by right clicking the server and seeing if you have a `Copy Server ID` option then click that and put that in the guild id section. If you do not have that option, Read [this guide](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID) on how to get the option, then just repeat what I said.
+
+## Module Installation
 
 Now you can restart/start your server again and DiscordLab is setup, you can now add modules to the bot via local admin or via the discord bot itself, `discordlab list` in local admin will show you all the currently available modules, `/discordlab list` will do the same thing via the discord bot. As I am writing, you have to type the module exactly for it to install so please make sure you do that.
 
