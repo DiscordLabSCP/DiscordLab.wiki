@@ -20,5 +20,7 @@ Now to get the guild IDs, first you should figure out what your main server is (
 
 Now you can restart/start your server again and DiscordLab is setup, you can now add modules to the bot via local admin or via the discord bot itself, `discordlab list` in local admin will show you all the currently available modules, `/discordlab list` will do the same thing via the discord bot. As I am writing, you have to type the module exactly for it to install so please make sure you do that.
 
+Once you have found a module or modules you would like to install, you can run `discordlab install` with the module name at the end so `discordlab install DiscordLab.Moderation` as an example, that will install the Moderation module. Same case for the discord bot command.
+
 You can also install modules directly by getting them through the GitHub releases. After you have installed modules, you will have to restart the server.
 
